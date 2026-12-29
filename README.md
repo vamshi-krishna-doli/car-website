@@ -30,7 +30,7 @@ Scroll through cinematic frame sequences, explore an exploded component view, co
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/KRISHNA2006usa/car-website.git
+https://github.com/vamshi-krishna-doli/car-website.git
 
 # 2. Enter the project folder
 cd car-website
@@ -70,7 +70,7 @@ car-website/
 ## 🔗 Resources
 
 - 🌐 **Live Demo** — *(coming soon — deploy via Netlify or GitHub Pages)*
-- 📦 **GitHub Repo** — [github.com/KRISHNA2006usa/car-website](https://github.com/KRISHNA2006usa/car-website)
+- 📦 **GitHub Repo** — [github.com/vamshi-krishna-doli/car-website](https://github.com/vamshi-krishna-doli/car-website)
 - 🛠️ **Tech Stack** — HTML5 · CSS3 · Vanilla JavaScript · Node.js
 
 ---
