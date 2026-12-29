@@ -39,7 +39,7 @@ cd car-website
 node server.js
 ```
 
-Then open **[http://localhost:3000](http://localhost:3000)** in your browser.
+Then open **http://localhost:3000** in your browser.
 
 > The server handles all MIME types correctly (WebP, MP4, JS, CSS) and sets CORS headers for local development — no extra setup needed.
 
@@ -69,7 +69,7 @@ car-website/
 
 ## 🔗 Resources
 
-- 🌐 **Live Demo** — *(coming soon — deploy via Netlify or GitHub Pages)*
+-- 🌐 **Live Demo** — [https://vamshi-krishna-doli.github.io/car-website/](https://vamshi-krishna-doli.github.io/car-website/)
 - 📦 **GitHub Repo** — [github.com/vamshi-krishna-doli/car-website](https://github.com/vamshi-krishna-doli/car-website)
 - 🛠️ **Tech Stack** — HTML5 · CSS3 · Vanilla JavaScript · Node.js
 
