@@ -30,7 +30,7 @@ Scroll through cinematic frame sequences, explore an exploded component view, co
 
 ```bash
 # 1. Clone the repo
-https://github.com/vamshi-krishna-doli/car-website.git
+git clone https://github.com/vamshi-krishna-doli/car-website.git
 
 # 2. Enter the project folder
 cd car-website
